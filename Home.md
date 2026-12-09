@@ -37,5 +37,7 @@ Outside of mistakes I made in my coding, there weren't many bugs I found in the 
 Credits/References
 
 https://www.spriters-resource.com - Floor, Blocks, Coins and Goombas
+
 AI - Guidance on the Python Code Base, Assisted on Level Building
+
 Java Reading List - https://www.geeksforgeeks.org/java/java/
